@@ -1,0 +1,14 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="48" fill="#0ea5e9"/>
+  <g transform="translate(32, 32)">
+    <path d="M64 16C38.88 16 16 38.88 16 64s22.88 48 48 48c7.14 0 14.04-1.26 20.46-3.6 1.8-.66 2.94-2.4 2.94-4.32 0-2.58-2.1-4.68-4.68-4.68-1.32 0-2.52.54-3.36 1.44-4.98 1.74-10.32 2.64-15.84 2.64-19.86 0-36-16.14-36-36s16.14-36 36-36 36 16.14 36 36c0 5.52-.9 10.86-2.64 15.84-.9.84-1.44 2.04-1.44 3.36 0 2.58 2.1 4.68 4.68 4.68 1.92 0 3.66-1.14 4.32-2.94 2.34-6.42 3.6-13.32 3.6-20.46C112 38.88 89.12 16 64 16z" fill="white"/>
+    <circle cx="46" cy="46" r="6" fill="white"/>
+    <circle cx="82" cy="46" r="6" fill="white"/>
+    <path d="M64 94c11.32 0 21.86-5.84 27.66-15H36.34C42.14 88.16 52.68 94 64 94z" fill="white"/>
+  </g>
+  <g transform="translate(48, 144)">
+    <rect width="96" height="8" rx="4" fill="white" opacity="0.3"/>
+    <rect width="72" height="8" rx="4" fill="white" opacity="0.5"/>
+    <rect width="48" height="8" rx="4" fill="white" opacity="0.7"/>
+  </g>
+</svg>
