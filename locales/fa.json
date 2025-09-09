@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "home": "خانه",
+    "chats": "چت‌ها",
+    "settings": "تنظیمات"
+  },
+  "settings": {
+    "title": "تنظیمات",
+    "language": "زبان",
+    "theme": "تم",
+    "notifications": "اعلان‌ها",
+    "about": "درباره"
+  },
+  "home": {
+    "title": "عرصه مغز",
+    "subtitle": "مسابقه آنلاین سوال و جواب",
+    "joinQuiz": "شرکت در مسابقه",
+    "createQuiz": "ایجاد مسابقه",
+    "leaderboard": "جدول امتیازات"
+  },
+  "chats": {
+    "title": "چت‌ها",
+    "noChats": "چت فعالی وجود ندارد",
+    "startChat": "شروع چت جدید"
+  },
+  "loading": {
+    "title": "عرصه مغز",
+    "subtitle": "در حال بارگذاری..."
+  },
+  "common": {
+    "loading": "در حال بارگذاری...",
+    "error": "خطایی رخ داده است",
+    "retry": "تلاش مجدد",
+    "cancel": "لغو",
+    "confirm": "تأیید",
+    "save": "ذخیره"
+  }
+}

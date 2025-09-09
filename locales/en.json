@@ -1,0 +1,38 @@
+{
+  "navigation": {
+    "home": "Home",
+    "chats": "Chats",
+    "settings": "Settings"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "notifications": "Notifications",
+    "about": "About"
+  },
+  "home": {
+    "title": "Brain Arena",
+    "subtitle": "Real-time Quiz Competition",
+    "joinQuiz": "Join Quiz",
+    "createQuiz": "Create Quiz",
+    "leaderboard": "Leaderboard"
+  },
+  "chats": {
+    "title": "Chats",
+    "noChats": "No active chats",
+    "startChat": "Start a new chat"
+  },
+  "loading": {
+    "title": "Brain Arena",
+    "subtitle": "Loading..."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save"
+  }
+}
